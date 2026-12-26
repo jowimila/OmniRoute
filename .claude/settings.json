@@ -4,11 +4,18 @@
       "source": {
         "source": "github",
         "repo": "affaan-m/ECC",
-        "ref": "v2.2.3"
+        "ref": "c05b2d6614f62f6db0047669aa4eefb223d478f9"
       }
     }
   },
   "enabledPlugins": {
     "ecc@ecc": true
+  },
+  "env": {
+    "ECC_HOOKS_ENABLED": "false"
+  },
+  "deniedMcpServers": [{ "serverName": "plugin:ecc:chrome-devtools" }],
+  "permissions": {
+    "deny": ["mcp__plugin_ecc_chrome-devtools"]
   }
 }
