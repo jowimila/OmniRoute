@@ -253,3 +253,11 @@ tests/homolog/ui/.auth/
 homolog-report/
 docker-compose.yml.bak
 .playwright-cli/
+
+# Shared Claude Code hooks are versioned; everything else under .claude/ stays local
+!.claude/
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+.claude/hooks/*
+!.claude/hooks/*.mjs
